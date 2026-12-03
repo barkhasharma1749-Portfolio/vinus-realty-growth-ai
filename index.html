@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <title>Vinus Realty Growth AI | Assessment Project</title>
 <meta name="description" content="AI-powered real estate marketing and lead generation for Vinus Consulting: strategy decks, research workflows, AI expert roles and Perplexity research.">
 <style>
@@ -35,17 +36,43 @@ h2{font-size:1.6rem;margin:0 0 .3rem}
 .gal a:hover img{transform:scale(1.03)}
 video{width:100%;max-width:360px;border-radius:12px;background:#000;display:block;margin:0 auto 1rem}
 audio{width:100%;margin:.2rem 0 1rem}
+
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.brand img{width:46px;height:46px}
+.brand b{font-size:1.25rem;letter-spacing:.14em}
+.brand small{display:block;color:#9fb0c8;letter-spacing:.08em;font-size:.72rem;font-weight:400}
+footer.site{background:#0b1f3a;color:#cbd6e6;border-top:3px solid var(--accent);padding:52px 0 0;margin-top:30px}
+footer.site .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
+footer.site h4{color:#fff;margin:0 0 .8rem;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+footer.site p{margin:.3rem 0;font-size:.92rem;color:#a9b8cf}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin:.45rem 0}
+footer.site a{color:#cbd6e6;text-decoration:none;font-size:.92rem}
+footer.site a:hover{color:var(--accent)}
+footer.site .fb{display:flex;align-items:center;gap:12px;margin-bottom:.8rem}
+footer.site .fb img{width:40px;height:40px}
+footer.site .fb b{color:#fff;letter-spacing:.14em}
+footer.site .bar{border-top:1px solid #22314d;margin-top:36px;padding:18px 0;font-size:.82rem;color:#8396b3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:720px){footer.site .cols{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+.herologo{display:block;width:100%;max-width:560px;border-radius:14px;margin:0 0 26px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.vwrap{position:relative;border-radius:12px;overflow:hidden;margin-bottom:1rem;cursor:pointer;line-height:0}
+.vwrap img{width:100%;height:auto;display:block;transition:transform .3s}
+.vwrap:hover img{transform:scale(1.02)}
+.vwrap video{margin:0;max-width:100%}
+.flogo{display:block;width:100%;max-width:240px;border-radius:10px;margin-bottom:.9rem}
 </style>
 </head>
-<body>
+<body id="top">
 <header class="hero">
   <div class="wrap">
+    <img class="herologo" src="logo-banner.jpg" alt="Barkha's Vinus Realty Growth AI - Real Estate Marketing Intelligence">
     <span class="tag">Assessment Project &middot; Vinus Consulting</span>
     <h1>Vinus Realty Growth AI</h1>
     <p>AI-powered real estate marketing and lead generation for Delhi NCR: strategy decks, research workflows, role-based AI experts and Perplexity research in one place.</p>
     <a class="btn" href="#decks">View the decks</a>
     <a class="btn ghost" href="#creatives">Creatives</a>
+    <a class="btn ghost" href="#video">Video</a>
     <a class="btn ghost" href="#perplexity">Perplexity project</a>
   </div>
 </header>
@@ -100,7 +127,9 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
     <h2>Video</h2>
     <p class="sub">Watch the project video.</p>
     <div class="card" style="max-width:420px">
-      <video controls preload="metadata" poster="gbc-video-poster.jpg" src="gbc-video.mp4"></video>
+      <div class="vwrap" id="vwrap" role="button" tabindex="0" aria-label="Play project video">
+        <img src="gbc-video-poster.jpg" alt="Vinus Realty Growth AI Quick Brief - play video">
+      </div>
       <a href="gbc-video.mp4" download>Download MP4</a>
     </div>
   </section>
@@ -127,8 +156,43 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   </section>
 </main>
 
-<footer>
-  <div class="wrap">Built by Barkha Sharma &middot; Digital Marketing Specialist &middot; Vinus Consulting</div>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img class="flogo" src="logo-banner.jpg" alt="Barkha's Vinus Realty Growth AI">
+        <p>AI-powered real estate marketing, lead generation and growth strategy for Vinus Consulting, Delhi NCR.</p>
+        <p>Built by Barkha Sharma, Digital Marketing Specialist.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#decks">Presentation decks</a></li>
+          <li><a href="#creatives">Campaign creatives</a></li>
+          <li><a href="#video">Video</a></li>
+          <li><a href="#docs">Documents</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://vinusconsulting.com/" target="_blank" rel="noopener">vinusconsulting.com</a></li>
+          <li><a href="#perplexity">Perplexity project</a></li>
+          <li><a href="#plugin">AI plugins &amp; skills</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bar">
+      <span>&copy; 2026 Vinus Realty Growth AI. All rights reserved.</span>
+      <span>Prices, availability and project details are subject to change. Please confirm with the authorized representative.</span>
+    </div>
+  </div>
 </footer>
+<script>
+(function(){var w=document.getElementById('vwrap');if(!w)return;
+function play(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.src='gbc-video.mp4';v.style.width='100%';w.innerHTML='';w.appendChild(v);w.style.cursor='default';w.onclick=null;}
+w.addEventListener('click',play);w.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});})();
+</script>
 </body>
 </html>
