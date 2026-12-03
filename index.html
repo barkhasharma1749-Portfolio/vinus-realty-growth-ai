@@ -28,6 +28,12 @@ h2{font-size:1.6rem;margin:0 0 .3rem}
 .card a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);align-self:flex-start}
 .qr{text-align:center}
 .qr img{width:200px;max-width:100%;border-radius:8px;border:1px solid var(--line);background:#fff;margin-bottom:.8rem}
+
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.gal a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gal a:hover img{transform:scale(1.03)}
+audio{width:100%;margin:.2rem 0 1rem}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
 </style>
 </head>
@@ -38,6 +44,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
     <h1>Vinus Realty Growth AI</h1>
     <p>AI-powered real estate marketing and lead generation for Delhi NCR: strategy decks, research workflows, role-based AI experts and Perplexity research in one place.</p>
     <a class="btn" href="#decks">View the decks</a>
+    <a class="btn ghost" href="#creatives">Creatives</a>
     <a class="btn ghost" href="#perplexity">Perplexity project</a>
   </div>
 </header>
@@ -47,13 +54,13 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
     <h2>Presentation decks</h2>
     <p class="sub">Download any deck as a PowerPoint file.</p>
     <div class="grid">
-      <div class="card"><span class="n">01 &middot; STRATEGY</span><h3>2027 Growth Strategy</h3><p>Competitor analysis, social content, SEO blog plan, high-demand locations and revenue growth actions.</p><a href="decks/Vinus_Consulting_2027_Growth_Strategy_Master_PPT.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">02 &middot; RESEARCH</span><h3>Competitor Research</h3><p>First-pass profiles of Investors Clinic, Anarock and Square Yards, with method and limits.</p><a href="decks/Vinus_Competitor_Research__3_.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">03 &middot; SALES</span><h3>Sales Pipeline Analysis</h3><p>Funnel stages, lead sources and customer behaviour to find the highest-ROI segments.</p><a href="decks/Vinus_Consulting_Sales_Pipeline_Analysis.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">04 &middot; MARKET</span><h3>High-Demand Locations</h3><p>Property price trends, investment drivers and an evaluation framework for key Indian markets.</p><a href="decks/Vinus_High_Demand_Property_Locations_Investment_Opportunities.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">05 &middot; AI PROMPTS</span><h3>10 Prompt Examples</h3><p>What the assistant does and ten example prompts with their outcomes.</p><a href="decks/Vinus_Realty_Growth_AI_10_Prompts_example.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">06 &middot; WORKFLOWS</span><h3>Research &amp; Summarization</h3><p>Competitor research, article summarization and market trend analysis workflows.</p><a href="decks/Vinus_Realty_Growth_AI_Research_Workflows.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">07 &middot; AI EXPERTS</span><h3>Role-Based AI Experts</h3><p>Four specialised AI roles with responsibilities, outputs and practical examples.</p><a href="decks/Vinus_Realty_Growth_AI_Role_Based_AI_Experts.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">01 &middot; STRATEGY</span><h3>2027 Growth Strategy</h3><p>Competitor analysis, social content, SEO blog plan, high-demand locations and revenue growth actions.</p><a href="Vinus_Consulting_2027_Growth_Strategy_Master_PPT.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">02 &middot; RESEARCH</span><h3>Competitor Research</h3><p>First-pass profiles of Investors Clinic, Anarock and Square Yards, with method and limits.</p><a href="Vinus_Competitor_Research__3_.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">03 &middot; SALES</span><h3>Sales Pipeline Analysis</h3><p>Funnel stages, lead sources and customer behaviour to find the highest-ROI segments.</p><a href="Vinus_Consulting_Sales_Pipeline_Analysis.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">04 &middot; MARKET</span><h3>High-Demand Locations</h3><p>Property price trends, investment drivers and an evaluation framework for key Indian markets.</p><a href="Vinus_High_Demand_Property_Locations_Investment_Opportunities.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">05 &middot; AI PROMPTS</span><h3>10 Prompt Examples</h3><p>What the assistant does and ten example prompts with their outcomes.</p><a href="Vinus_Realty_Growth_AI_10_Prompts_example.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">06 &middot; WORKFLOWS</span><h3>Research &amp; Summarization</h3><p>Competitor research, article summarization and market trend analysis workflows.</p><a href="Vinus_Realty_Growth_AI_Research_Workflows.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">07 &middot; AI EXPERTS</span><h3>Role-Based AI Experts</h3><p>Four specialised AI roles with responsibilities, outputs and practical examples.</p><a href="Vinus_Realty_Growth_AI_Role_Based_AI_Experts.pptx" download>Download PPTX</a></div>
     </div>
   </section>
 
@@ -62,13 +69,13 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
     <p class="sub">Scan with your phone or click the button to open the research session.</p>
     <div class="grid">
       <div class="card qr">
-        <img src="assets/qr-perplexity-research.png" alt="QR code for the Perplexity competitor research session">
+        <img src="qr-perplexity-research.png" alt="QR code for the Perplexity competitor research session">
         <h3>Competitor research session</h3>
         <p>Source for the Competitor Research deck.</p>
         <a href="https://www.perplexity.ai/session/dd439661-059d-48df-b40f-f1393a51f221" target="_blank" rel="noopener">Open in Perplexity</a>
       </div>
       <div class="card qr">
-        <img src="assets/qr-perplexity-prompts.png" alt="QR code for the Perplexity prompts session">
+        <img src="qr-perplexity-prompts.png" alt="QR code for the Perplexity prompts session">
         <h3>Prompts session</h3>
         <p>Linked from the 10 Prompt Examples deck.</p>
         <a href="https://www.perplexity.ai/session/82a7ca91-ef9c-4a17-b54a-81fcebf8a919" target="_blank" rel="noopener">Open in Perplexity</a>
@@ -76,11 +83,35 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
     </div>
   </section>
 
+  <section id="creatives">
+    <h2>Campaign creatives</h2>
+    <p class="sub">Sample Godrej GBC ad creatives for Meta. Click any image to view it full size.</p>
+    <div class="gal">
+      <a href="gbc-global-business-city.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-global-business-city.jpg" alt="Godrej GBC Global Business City ad, 1:1"></a>
+      <a href="gbc-golf-course-living-portrait.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-golf-course-living-portrait.jpg" alt="Golf-course living at Global Business City ad, 2:3 portrait"></a>
+      <a href="gbc-golf-course-living-dark.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-golf-course-living-dark.jpg" alt="Golf-course living ad in dark gold style, 1:1"></a>
+      <a href="gbc-greener-living.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-greener-living.jpg" alt="A greener way to live at Godrej GBC ad, 1:1"></a>
+    </div>
+    <p class="sub" style="margin-top:1rem">Prices, availability and project details are subject to change. Please confirm with the authorized representative.</p>
+  </section>
+
+  <section id="docs">
+    <h2>Documents &amp; audio</h2>
+    <p class="sub">Project documentation, output templates, the assistant skill file and campaign analysis.</p>
+    <div class="grid">
+      <div class="card"><span class="n">DOCUMENT</span><h3>Project Documentation</h3><p>Overview, purpose and target users of the Vinus Realty Growth AI assistant.</p><a href="Project_Documentation_Assistant.docx" download>Download DOCX</a></div>
+      <div class="card"><span class="n">DOCUMENT</span><h3>Output Templates</h3><p>Prompt and output templates, including a sample marketing strategy.</p><a href="Output_Templates.docx" download>Download DOCX</a></div>
+      <div class="card"><span class="n">SKILL FILE</span><h3>Assistant Skill (Markdown)</h3><p>The full instructions that define how Vinus Realty Growth AI works.</p><a href="Vinus_Realty_Growth_AI_SKILL.md" download>Download MD</a></div>
+      <div class="card"><span class="n">ANALYSIS</span><h3>Meta Ads Campaign Analysis</h3><p>Lead campaign results for Sep to Dec 2026: what worked, what didn't and next steps.</p><a href="Meta_Ads_Campaign_Analysis.pptx" download>Download PPTX</a></div>
+      <div class="card"><span class="n">AUDIO</span><h3>Audio recording</h3><p>Godrej golf-course homes audio file.</p><audio controls preload="none" src="godrej-gbc-audio.m4a"></audio><a href="godrej-gbc-audio.m4a" download>Download M4A</a></div>
+    </div>
+  </section>
+
   <section id="plugin">
     <h2>Claude plugin</h2>
     <p class="sub">The Vinus Global Media digital marketing skill, packaged as a plugin.</p>
     <div class="grid">
-      <div class="card"><span class="n">SKILL</span><h3>Digital Marketing &amp; Generative AI</h3><p>SEO, social media, Google Ads, content marketing and automation workflows.</p><a href="plugins/vinus-global-media-digital-marketing-generative-ai.zip" download>Download ZIP</a></div>
+      <div class="card"><span class="n">SKILL</span><h3>Digital Marketing &amp; Generative AI</h3><p>SEO, social media, Google Ads, content marketing and automation workflows.</p><a href="vinus-global-media-digital-marketing-generative-ai.zip" download>Download ZIP</a></div>
     </div>
   </section>
 </main>
