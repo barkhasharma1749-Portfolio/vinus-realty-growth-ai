@@ -33,6 +33,7 @@ h2{font-size:1.6rem;margin:0 0 .3rem}
 .gal a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
 .gal a:hover img{transform:scale(1.03)}
+video{width:100%;max-width:360px;border-radius:12px;background:#000;display:block;margin:0 auto 1rem}
 audio{width:100%;margin:.2rem 0 1rem}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
 </style>
@@ -95,6 +96,15 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
     <p class="sub" style="margin-top:1rem">Prices, availability and project details are subject to change. Please confirm with the authorized representative.</p>
   </section>
 
+  <section id="video">
+    <h2>Video</h2>
+    <p class="sub">Watch the project video.</p>
+    <div class="card" style="max-width:420px">
+      <video controls preload="metadata" poster="gbc-video-poster.jpg" src="gbc-video.mp4"></video>
+      <a href="gbc-video.mp4" download>Download MP4</a>
+    </div>
+  </section>
+
   <section id="docs">
     <h2>Documents &amp; audio</h2>
     <p class="sub">Project documentation, output templates, the assistant skill file and campaign analysis.</p>
@@ -108,10 +118,11 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   </section>
 
   <section id="plugin">
-    <h2>Claude plugin</h2>
-    <p class="sub">The Vinus Global Media digital marketing skill, packaged as a plugin.</p>
+    <h2>AI plugins &amp; skills</h2>
+    <p class="sub">The Vinus digital marketing skill for Claude, and the skill shared on Gemini.</p>
     <div class="grid">
-      <div class="card"><span class="n">SKILL</span><h3>Digital Marketing &amp; Generative AI</h3><p>SEO, social media, Google Ads, content marketing and automation workflows.</p><a href="vinus-global-media-digital-marketing-generative-ai.zip" download>Download ZIP</a></div>
+      <div class="card"><span class="n">CLAUDE PLUGIN</span><h3>Digital Marketing &amp; Generative AI</h3><p>SEO, social media, Google Ads, content marketing and automation workflows.</p><a href="vinus-global-media-digital-marketing-generative-ai.zip" download>Download ZIP</a></div>
+<div class="card"><span class="n">GEMINI</span><h3>Gemini Skill</h3><p>The Vinus skill shared on Google Gemini. Opens in a new tab.</p><a href="https://gemini.google.com/customize/skills/d/1UD2cgvTlxx80nofROUo6v9q-aDA-Yys2?usp=sharing" target="_blank" rel="noopener">Open in Gemini</a></div>
     </div>
   </section>
 </main>
