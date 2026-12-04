@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workspace Design | Vinus Realty Growth AI</title>
+<style>
+@page{size:A4;margin:14mm}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0b1f3a;line-height:1.5;font-size:13px;background:#f6f8fb}
+.pg{max-width:900px;margin:0 auto;padding:28px 28px 40px;background:#fff}
+.hd{background:#0b1f3a;color:#fff;border-radius:10px;padding:20px 24px;border-bottom:4px solid #c8963e}
+.hd small{color:#c8963e;letter-spacing:.14em;font-weight:700;font-size:10px;text-transform:uppercase}.hd h1{margin:4px 0 2px;font-size:24px}.hd p{margin:0;color:#cbd6e6;font-size:12px}
+h2{font-size:15px;margin:20px 0 6px;border-left:4px solid #c8963e;padding-left:8px}
+p{margin:4px 0}.m{color:#5b6b82}
+.wf{border:2px solid #0b1f3a;border-radius:10px;overflow:hidden;margin:10px 0;break-inside:avoid;font-size:11px}
+.top{background:#0b1f3a;color:#fff;padding:7px 12px;display:flex;justify-content:space-between}
+.body{display:grid;grid-template-columns:150px 1fr 190px;min-height:300px}
+.col{padding:10px;border-right:1px solid #e2e8f0}.col:last-child{border:0}
+.col h4{margin:0 0 6px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#c8963e}
+.bx{border:1px dashed #9fb0c8;border-radius:6px;padding:5px 7px;margin:4px 0;background:#f8fafc}
+.prompt{border:2px solid #c8963e;border-radius:8px;padding:10px;margin-bottom:8px;color:#5b6b82}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.tiles div{border:1px solid #c8963e;background:#fdf6e9;border-radius:6px;padding:12px 4px;text-align:center;font-weight:600}
+.lbl{display:inline-block;background:#c8963e;color:#0b1f3a;border-radius:50%;width:16px;height:16px;text-align:center;font-size:10px;font-weight:700;line-height:16px;margin-right:4px}
+table{width:100%;border-collapse:collapse;margin:6px 0;font-size:12px}th,td{border:1px solid #e2e8f0;padding:5px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}
+.j{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:8px 0;break-inside:avoid}
+.j div{border:1px solid #e2e8f0;border-top:4px solid #c8963e;border-radius:8px;padding:8px;font-size:11px}.j b{display:block;margin-bottom:3px;font-size:12px}
+.ft{margin-top:18px;font-size:11px;color:#5b6b82;border-top:1px solid #e2e8f0;padding-top:8px}
+@media print{body{background:#fff}.pg{padding:0;max-width:none}}
+@media screen and (max-width:700px){.body{grid-template-columns:1fr}.j{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><div class="pg">
+<div class="hd"><small>Project AURA &middot; Personal AI Workspace</small><h1>Workspace Design</h1><p>Dashboard design, workspace layout and user journey for Vinus Realty Growth AI &middot; Prepared by Barkha Sharma</p></div>
+
+<h2>1. Purpose</h2>
+<p>One central workspace where the Vinus Consulting marketing and sales team can plan campaigns, create content, generate leads and analyse performance. The workspace is a Perplexity project, so the instructions, source files and past sessions all sit in one place.</p>
+
+<h2>2. Dashboard wireframe</h2>
+<div class="wf"><div class="top"><b>Vinus Realty Growth AI</b><span>Projects &rsaquo; Vinus Realty Growth AI</span></div>
+<div class="body">
+<div class="col"><h4><span class="lbl">1</span>Navigation</h4><div class="bx">New session</div><div class="bx">Projects</div><div class="bx">Plugins</div><div class="bx">Artefacts</div><div class="bx">Automations</div></div>
+<div class="col"><h4><span class="lbl">2</span>Main work area</h4>
+<div class="prompt">Start a session in Vinus Realty Growth AI&hellip; (Search / Computer)</div>
+<div class="tiles"><div>Marketing Strategy</div><div>Ad Creatives &amp; Copy</div><div>SEO &amp; Content</div><div>Lead Generation</div><div>Sales Support</div><div>Campaign Analysis</div></div>
+<h4 style="margin-top:12px"><span class="lbl">3</span>Recent sessions</h4><div class="bx">Campaign performance analysis</div><div class="bx">Market trend analysis</div><div class="bx">Competitor research report</div></div>
+<div class="col"><h4><span class="lbl">4</span>Project settings</h4><div class="bx"><b>Instructions</b><br>System instructions and skill file</div><div class="bx"><b>Sources</b><br>Brochures, creatives, campaign reports</div><div class="bx"><b>Automations</b><br>Scheduled tasks</div></div>
+</div></div>
+<table><tr><th>Zone</th><th>What it does</th></tr>
+<tr><td>1. Navigation</td><td>Start a new session or move between projects and tools.</td></tr>
+<tr><td>2. Main work area</td><td>Type a prompt or start from one of six task tiles; recent sessions can be reopened.</td></tr>
+<tr><td>3. Recent sessions</td><td>Keeps past analyses, reports and research for reuse.</td></tr>
+<tr><td>4. Project settings</td><td>Holds the assistant's instructions and the source files it works from.</td></tr></table>
+
+<h2>3. User journey</h2>
+<p class="m">Primary users: the digital marketing team, the sales team and marketing managers.</p>
+<div class="j">
+<div><b>1. Open</b>Open the Vinus Realty Growth AI project.</div>
+<div><b>2. Choose</b>Pick a task tile or paste a prompt from the prompt library.</div>
+<div><b>3. Add inputs</b>Attach data such as a campaign export, or rely on the project sources.</div>
+<div><b>4. Review</b>Read the tables, findings and flagged gaps. Check any figures that matter.</div>
+<div><b>5. Refine</b>Ask follow-up questions or request a different format.</div>
+<div><b>6. Use</b>Use the output in ads, WhatsApp follow-ups, emails or reports.</div>
+</div>
+
+<h2>4. Design principles</h2>
+<ul style="margin:4px 0 4px 18px;padding:0"><li><b>Everything in one place:</b> instructions, sources and sessions share one project.</li>
+<li><b>Start fast:</b> six task tiles cover the most common marketing jobs.</li>
+<li><b>Trust built in:</b> the assistant flags missing information rather than inventing prices, results or competitor data.</li>
+<li><b>Reusable work:</b> past sessions stay available so analyses can be repeated with new data.</li></ul>
+<div class="ft">Vinus Realty Growth AI &middot; Project AURA &middot; Build Your Personal AI Work Assistant</div>
+</div></body></html>

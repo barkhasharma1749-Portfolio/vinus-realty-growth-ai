@@ -72,6 +72,10 @@ footer h4{color:#fff;margin:0 0 .8rem;font-size:.82rem;letter-spacing:.12em;text
 footer ul{list-style:none;margin:0;padding:0}footer li{margin:.45rem 0}footer li a{text-decoration:none;font-size:.9rem;color:#cbd6e6}footer li a:hover{color:var(--gold)}
 .bar{border-top:1px solid #22314d;margin-top:34px;padding:18px 0;font-size:.8rem;color:#8396b3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:860px){.fc{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fc{grid-template-columns:1fr}}
+.chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.chk .card{flex-direction:row;gap:14px;align-items:flex-start;padding:18px}
+.tick{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:800}
+.chk h3{font-size:1rem;margin:0 0 .2rem}.chk p{margin:0 0 .5rem;font-size:.88rem}.chk .l{margin-right:14px;font-size:.9rem}
 /* lightbox + reveal */
 #lb{position:fixed;inset:0;background:rgba(5,10,20,.92);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out;padding:20px}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:10px}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
@@ -81,7 +85,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:.45rem 0}footer li
 <body id="top">
 <header class="top"><div class="wrap nav">
   <a class="logo" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#13305a" stroke="#c8963e" stroke-width="2"/><path d="M14 16h10l8 22 8-22h10L36 50H28z" fill="#c8963e"/></svg><span>VINUS<small>REALTY GROWTH AI</small></span></a>
-  <nav class="links"><a href="#how">Screenshots</a><a href="#decks">Decks</a><a href="#creatives">Creatives</a><a href="#video">Video</a><a href="#docs">Resources</a></nav>
+  <nav class="links"><a href="#aura">Deliverables</a><a href="#how">Screenshots</a><a href="#decks">Decks</a><a href="#creatives">Creatives</a><a href="#video">Video</a><a href="#docs">Resources</a></nav>
   <a class="dc" href="https://discord.gg/GdMe4u3SK" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3A19.7 19.7 0 0 0 3.7 4.4C.6 9 -.2 13.5.2 18a20 20 0 0 0 6 3l1-1.6c-.6-.2-1.100-.5-1.700-.8l.4-.3a14 14 0 0 0 12.200 0l.4.3c-.5.3-1.100.6-1.700.8l1 1.600a20 20 0 0 0 6-3c.5-5.200-.8-9.700-3.500-13.600zM8.500 15.300c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400zm7 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400z"/></svg>Join Discord</a>
 </div></header>
 
@@ -95,6 +99,8 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:.45rem 0}footer li
 </div></section>
 
 <main>
+<section id="aura" class="alt"><div class="wrap"><span class="eyebrow rv">Assessment</span><h2 class="rv">Project AURA deliverables</h2><p class="sub rv">Build your personal AI work assistant: all seven deliverables in one checklist.</p><div class="chk"><div class="card rv"><span class="tick">&#10003;</span><div><h3>Documentation</h3><p>Project overview, purpose and target users.</p><a class="l" href="Project_Documentation_Assistant.docx" download>Download DOCX</a></div></div><div class="card rv"><span class="tick">&#10003;</span><div><h3>Prompt Library</h3><p>Ten example prompts with their outcomes.</p><a class="l" href="Vinus_Realty_Growth_AI_10_Prompts_example.pptx" download>Download PPTX</a></div></div><div class="card rv"><span class="tick">&#10003;</span><div><h3>Role-Based Expert Prompts</h3><p>Specialised AI roles with responsibilities and outputs.</p><a class="l" href="Vinus_Realty_Growth_AI_Role_Based_AI_Experts.pptx" download>Download PPTX</a></div></div><div class="card rv"><span class="tick">&#10003;</span><div><h3>Output Templates</h3><p>Prompt and output templates, including a sample strategy.</p><a class="l" href="Output_Templates.docx" download>Download DOCX</a></div></div><div class="card rv"><span class="tick">&#10003;</span><div><h3>Research Workflows</h3><p>Competitor research, article summarization and market trend analysis.</p><a class="l" href="Vinus_Realty_Growth_AI_Research_Workflows.pptx" download>Download PPTX</a></div></div><div class="card rv"><span class="tick">&#10003;</span><div><h3>Workspace Design</h3><p>Dashboard wireframe, workspace layout and user journey.</p><a class="l" href="workspace-design.html" target="_blank" rel="noopener">View page</a><a class="l" href="workspace-design.pdf" target="_blank" rel="noopener">PDF</a></div></div><div class="card rv"><span class="tick">&#10003;</span><div><h3>Testing Report</h3><p>Three test cases, quality checks and improvements.</p><a class="l" href="testing-report.html" target="_blank" rel="noopener">View page</a><a class="l" href="testing-report.pdf" target="_blank" rel="noopener">PDF</a></div></div></div></div></section>
+
 <section id="how"><div class="wrap">
   <span class="eyebrow rv">Sample screenshots</span><h2 class="rv">AI Assistant Sample Screenshots</h2>
   <p class="sub rv">Sample screenshots of the tasks performed with the AI assistant through Perplexity. Click any screenshot to enlarge it.</p>

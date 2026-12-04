@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing Report | Vinus Realty Growth AI</title>
+<style>
+@page{size:A4;margin:14mm}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0b1f3a;line-height:1.5;font-size:12px;background:#f6f8fb}
+.pg{max-width:900px;margin:0 auto;padding:28px 28px 40px;background:#fff}
+.hd{background:#0b1f3a;color:#fff;border-radius:10px;padding:20px 24px;border-bottom:4px solid #c8963e}
+.hd small{color:#c8963e;letter-spacing:.14em;font-weight:700;font-size:10px;text-transform:uppercase}.hd h1{margin:4px 0 2px;font-size:24px}.hd p{margin:0;color:#cbd6e6;font-size:12px}
+h2{font-size:14px;margin:14px 0 5px;color:#0b1f3a;border-left:4px solid #c8963e;padding-left:8px}
+p{margin:4px 0}.m{color:#5b6b82}
+.tc{border:1px solid #e2e8f0;border-radius:10px;padding:9px 12px;margin:8px 0;break-inside:avoid}
+.tc h3{margin:0 0 6px;font-size:14px}.tc h3 span{background:#c8963e;color:#0b1f3a;border-radius:20px;padding:1px 9px;font-size:11px;margin-right:6px}
+.r{display:grid;grid-template-columns:110px 1fr;gap:2px 10px;margin:3px 0}.r b{color:#5b6b82;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:6px 0;font-size:12px}th,td{border:1px solid #e2e8f0;padding:5px 8px;text-align:left;vertical-align:top}th{background:#f1f4f9}
+.ok{color:#15803d;font-weight:700}
+ul{margin:4px 0 4px 18px;padding:0}li{margin:2px 0}
+.ft{margin-top:18px;font-size:11px;color:#5b6b82;border-top:1px solid #e2e8f0;padding-top:8px}
+@media print{body{background:#fff}.pg{padding:0;max-width:none}}
+</style></head><body><div class="pg">
+<div class="hd"><small>Project AURA &middot; Testing &amp; Validation</small><h1>Testing Report</h1><p>Vinus Realty Growth AI, run in a Perplexity project &middot; Prepared by Barkha Sharma &middot; December 2026</p></div>
+
+<h2>1. Objective and method</h2>
+<p>To check that the assistant gives accurate, clear and useful output for real estate marketing tasks. Three test cases were run in the Perplexity project using the assistant's instructions and skill file. Each output was checked on three criteria: <b>accuracy</b> (figures and claims), <b>clarity</b> (structure and wording) and <b>usefulness</b> (can a marketer act on it). Where figures could be recalculated from the output itself, they were.</p>
+
+<h2>2. Test cases</h2>
+<div class="tc"><h3><span>Test 1</span>Campaign performance analysis</h3>
+<div class="r"><b>Task</b><span>Analyse Meta Ads lead campaigns from the campaign export attached in the session.</span></div>
+<div class="r"><b>Output</b><span>A table of 10 lead campaigns (leads, spend, CPL, CTR), then "What is working" and "What is not working".</span></div>
+<div class="r"><b>Accuracy</b><span><span class="ok">Pass.</span> CPL was recalculated as spend &divide; leads for all 10 rows and matches. Totals work out to 87 leads and &#8377;27,189 spend; the "26 leads, 30% of total" claim for DMIC is correct (26 &divide; 87).</span></div>
+<div class="r"><b>Clarity</b><span><span class="ok">Pass.</span> Table first, then short bullets on what is and is not working.</span></div>
+<div class="r"><b>Usefulness</b><span><span class="ok">Pass.</span> Identified the best CPL (&#8377;174), the volume leader (DMIC) and weak recent campaigns (&#8377;530 to &#8377;536 per lead). Also flagged tracking gaps instead of guessing.</span></div></div>
+
+<div class="tc"><h3><span>Test 2</span>Market trend research</h3>
+<div class="r"><b>Prompt</b><span>"Use the vinus-realty-growth-ai skill. Please analyze industry trends, identify opportunities, and provide future market predictions."</span></div>
+<div class="r"><b>Output</b><span>A market summary and key findings (volumes, value, premiumization, NRI demand, city differences, outlook) with inline source tags.</span></div>
+<div class="r"><b>Accuracy</b><span><span class="ok">Pass, with a follow-up.</span> Every finding carries a source tag, and the assistant noted that different trackers report different figures. The statistics themselves were not independently re-verified in this test.</span></div>
+<div class="r"><b>Clarity</b><span><span class="ok">Pass.</span> Summary first, then bold-led bullets.</span></div>
+<div class="r"><b>Usefulness</b><span><span class="ok">Pass.</span> Useful for positioning (premium homes, NRI buyers, NCR-specific trends).</span></div></div>
+
+<div class="tc"><h3><span>Test 3</span>Structured performance report from a template</h3>
+<div class="r"><b>Prompt</b><span>"Act as a Senior Digital Marketing Data Analyst for Vinus Consulting. Create a professional Digital Marketing Performance Analysis Report using the following structure&hellip;"</span></div>
+<div class="r"><b>Output</b><span>A report with campaign overview, performance summary, KPI formulas, a metrics table and performance analysis.</span></div>
+<div class="r"><b>Accuracy</b><span><span class="ok">Pass.</span> No dataset was supplied, and the assistant said so and labelled every number as illustrative rather than presenting it as real performance. Sample calculations were rechecked (CTR, CPC, CPL, qualification rate, CPQL, CPSV for all three campaigns) and are correct.</span></div>
+<div class="r"><b>Clarity</b><span><span class="ok">Pass.</span> Followed the requested structure; formulas shown before the results.</span></div>
+<div class="r"><b>Usefulness</b><span><span class="ok">Pass.</span> Explains why CPL alone can mislead, using qualification rate and cost per site visit.</span></div></div>
+
+<h2>3. Summary of results</h2>
+<table><tr><th>Test</th><th>Accuracy</th><th>Clarity</th><th>Usefulness</th></tr>
+<tr><td>1. Campaign analysis</td><td class="ok">Pass</td><td class="ok">Pass</td><td class="ok">Pass</td></tr>
+<tr><td>2. Market trends</td><td class="ok">Pass*</td><td class="ok">Pass</td><td class="ok">Pass</td></tr>
+<tr><td>3. Report from template</td><td class="ok">Pass</td><td class="ok">Pass</td><td class="ok">Pass</td></tr></table>
+<p class="m">*Figures carry sources but were not re-verified.</p>
+
+<h2>4. Improvements and refinements</h2>
+<ul>
+<li><b>Re-run Test 3 with real data.</b> Supply an actual campaign export so the report contains real figures instead of illustrative ones.</li>
+<li><b>Close the tracking gap found in Test 1.</b> Add landing-page-view and lead-quality fields to the export so the assistant can judge beyond CPL.</li>
+<li><b>Ask for source links in Test 2 prompts.</b> Add "include a source link for every statistic" to the market research prompt and spot-check key numbers.</li>
+<li><b>Keep the safeguards.</b> The instructions that stop the assistant inventing prices, results or competitor data worked as intended and should stay.</li>
+</ul>
+<div class="ft">Vinus Realty Growth AI &middot; Project AURA &middot; Build Your Personal AI Work Assistant</div>
+</div></body></html>
