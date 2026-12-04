@@ -4,195 +4,175 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
-<title>Vinus Realty Growth AI | Assessment Project</title>
-<meta name="description" content="AI-powered real estate marketing and lead generation for Vinus Consulting: strategy decks, research workflows, AI expert roles and Perplexity research.">
+<title>Vinus Realty Growth AI | Portfolio Project</title>
+<meta name="description" content="Vinus Realty Growth AI: an AI assistant for real estate marketing, lead generation and campaign analysis. Walkthrough, decks, creatives and resources.">
 <style>
-:root{--bg:#f6f8fb;--card:#fff;--ink:#0b1f3a;--muted:#5b6b82;--accent:#c8963e;--line:#e2e8f0}
-@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#121c30;--ink:#eef2f8;--muted:#9fb0c8;--line:#22314d}}
-*{box-sizing:border-box}
+:root{--navy:#0b1f3a;--navy2:#13305a;--gold:#c8963e;--bg:#f6f8fb;--card:#fff;--ink:#0b1f3a;--muted:#5b6b82;--line:#e2e8f0;--sh:0 8px 28px rgba(11,31,58,.08)}
+@media(prefers-color-scheme:dark){:root{--bg:#0a111f;--card:#111b2f;--ink:#eef2f8;--muted:#9fb0c8;--line:#22314d;--sh:0 8px 28px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.hero{background:#0b1f3a;color:#fff;padding:72px 0 64px}
-.hero .tag{display:inline-block;color:var(--accent);letter-spacing:.12em;font-size:.8rem;font-weight:700;text-transform:uppercase}
-.hero h1{font-size:clamp(2rem,5vw,3.2rem);margin:.4rem 0 .6rem;line-height:1.15}
-.hero p{max-width:640px;color:#cbd6e6;margin:0 0 1.4rem}
-.btn{display:inline-block;padding:11px 20px;border-radius:8px;background:var(--accent);color:#0b1f3a;font-weight:700;text-decoration:none;margin:0 8px 8px 0}
-.btn.ghost{background:transparent;color:#fff;border:1px solid #5b7399}
-section{padding:48px 0}
-h2{font-size:1.6rem;margin:0 0 .3rem}
-.sub{color:var(--muted);margin:0 0 1.6rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
-.card h3{margin:.1rem 0 .4rem;font-size:1.05rem}
-.card p{margin:0 0 1rem;color:var(--muted);font-size:.93rem;flex:1}
-.card .n{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
-.card a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);align-self:flex-start}
-.qr{text-align:center}
-.qr img{width:200px;max-width:100%;border-radius:8px;border:1px solid var(--line);background:#fff;margin-bottom:.8rem}
-
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(11,31,58,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(200,150,62,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;letter-spacing:.06em}
+.logo img{width:34px;height:34px}.logo small{display:block;font-size:.62rem;font-weight:400;letter-spacing:.14em;color:#9fb0c8}
+.links{display:flex;gap:22px}.links a{color:#cbd6e6;text-decoration:none;font-size:.9rem;position:relative}
+.links a:after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--gold);transition:width .25s}.links a:hover:after{width:100%}.links a:hover{color:#fff}
+.dc{display:inline-flex;align-items:center;gap:8px;background:#5865f2;color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;padding:9px 16px;border-radius:8px;transition:transform .2s,box-shadow .2s}
+.dc:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(88,101,242,.5)}.dc svg{width:18px;height:18px;fill:#fff}
+@media(max-width:860px){.links{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:76px 0 84px;background:linear-gradient(120deg,#0b1f3a,#13305a,#0b1f3a);background-size:200% 200%;animation:flow 14s ease infinite}
+@keyframes flow{50%{background-position:100% 50%}}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(200,150,62,.35),transparent 70%);animation:float 9s ease-in-out infinite}
+.o1{width:380px;height:380px;right:-80px;top:-100px}.o2{width:260px;height:260px;left:-60px;bottom:-90px;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(26px)}}
+.hg{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tag{color:var(--gold);letter-spacing:.14em;font-size:.78rem;font-weight:700;text-transform:uppercase}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:.5rem 0 1rem}.hero h1 span{color:var(--gold)}
+.hero p{color:#cbd6e6;max-width:560px;margin:0 0 1.6rem}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;margin:0 10px 10px 0;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:transparent;color:#fff;border:1px solid #5b7399}
+.banner{width:100%;max-width:400px;justify-self:end;border-radius:16px;box-shadow:0 14px 44px rgba(0,0,0,.45);animation:float 7s ease-in-out infinite}
+@media(max-width:860px){.hg{grid-template-columns:1fr}.banner{justify-self:start;max-width:320px}}
+/* sections */
+section{padding:60px 0}section.alt{background:rgba(200,150,62,.06)}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.12em;font-size:.76rem;text-transform:uppercase}
+h2{font-size:1.9rem;margin:.2rem 0 .3rem}.sub{color:var(--muted);margin:0 0 1.8rem;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;box-shadow:var(--sh);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.card h3{margin:.2rem 0 .4rem;font-size:1.05rem}.card p{margin:0 0 1rem;color:var(--muted);font-size:.92rem;flex:1}
+.n{font-size:.72rem;color:var(--gold);font-weight:700;letter-spacing:.1em}
+.card a.l{font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold);align-self:flex-start}
+.qr{text-align:center}.qr img{width:190px;max-width:100%;border-radius:10px;border:1px solid var(--line);background:#fff;margin:0 auto 1rem}.qr a.l{align-self:center}
+/* steps */
+.step{display:grid;grid-template-columns:.85fr 1.5fr;gap:30px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;margin-bottom:22px;box-shadow:var(--sh)}
+.step:nth-child(even){grid-template-columns:1.5fr .85fr}.step:nth-child(even) .st{order:2}
+.num{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;margin-bottom:.7rem}
+.step h3{margin:0 0 .5rem;font-size:1.3rem}.step p{color:var(--muted);margin:0}
+.badge{display:inline-block;margin-top:.8rem;font-size:.75rem;font-weight:700;color:var(--gold);border:1px solid var(--gold);border-radius:20px;padding:2px 10px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.shots img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;transition:transform .3s,box-shadow .3s;background:#fff}
+.shots img:only-child{aspect-ratio:auto}
+.shots img:hover{transform:scale(1.04);box-shadow:0 10px 26px rgba(0,0,0,.25)}
+@media(max-width:860px){.step,.step:nth-child(even){grid-template-columns:1fr}.step:nth-child(even) .st{order:0}}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.gal a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
-.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
-.gal a:hover img{transform:scale(1.03)}
-video{width:100%;max-width:360px;border-radius:12px;background:#000;display:block;margin:0 auto 1rem}
+.gal a{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh)}.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.gal a:hover img{transform:scale(1.06)}
+.vwrap{position:relative;border-radius:14px;overflow:hidden;cursor:pointer;line-height:0;max-width:440px;box-shadow:var(--sh)}.vwrap img,.vwrap video{width:100%;height:auto;display:block}.vwrap:hover img{filter:brightness(1.06)}
 audio{width:100%;margin:.2rem 0 1rem}
-
-.brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}
-.brand img{width:46px;height:46px}
-.brand b{font-size:1.25rem;letter-spacing:.14em}
-.brand small{display:block;color:#9fb0c8;letter-spacing:.08em;font-size:.72rem;font-weight:400}
-footer.site{background:#0b1f3a;color:#cbd6e6;border-top:3px solid var(--accent);padding:52px 0 0;margin-top:30px}
-footer.site .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
-footer.site h4{color:#fff;margin:0 0 .8rem;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
-footer.site p{margin:.3rem 0;font-size:.92rem;color:#a9b8cf}
-footer.site ul{list-style:none;margin:0;padding:0}
-footer.site li{margin:.45rem 0}
-footer.site a{color:#cbd6e6;text-decoration:none;font-size:.92rem}
-footer.site a:hover{color:var(--accent)}
-footer.site .fb{display:flex;align-items:center;gap:12px;margin-bottom:.8rem}
-footer.site .fb img{width:40px;height:40px}
-footer.site .fb b{color:#fff;letter-spacing:.14em}
-footer.site .bar{border-top:1px solid #22314d;margin-top:36px;padding:18px 0;font-size:.82rem;color:#8396b3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-@media(max-width:720px){footer.site .cols{grid-template-columns:1fr}}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
-.herologo{display:block;width:100%;max-width:560px;border-radius:14px;margin:0 0 26px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.vwrap{position:relative;border-radius:12px;overflow:hidden;margin-bottom:1rem;cursor:pointer;line-height:0}
-.vwrap img{width:100%;height:auto;display:block;transition:transform .3s}
-.vwrap:hover img{transform:scale(1.02)}
-.vwrap video{margin:0;max-width:100%}
-.flogo{display:block;width:100%;max-width:240px;border-radius:10px;margin-bottom:.9rem}
+.cta{background:linear-gradient(120deg,#5865f2,#3b46c4);color:#fff;border-radius:18px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.cta h2{margin:0}.cta p{margin:.3rem 0 0;color:#e4e7ff}
+.cta .dc{background:#fff;color:#3b46c4}.cta .dc svg{fill:#3b46c4}
+/* footer */
+footer.site{background:var(--navy);color:#cbd6e6;border-top:3px solid var(--gold);padding:52px 0 0}
+.fc{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}footer p{margin:.4rem 0 1rem;font-size:.9rem;color:#a9b8cf}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:.45rem 0}footer li a{text-decoration:none;font-size:.9rem;color:#cbd6e6}footer li a:hover{color:var(--gold)}
+.bar{border-top:1px solid #22314d;margin-top:34px;padding:18px 0;font-size:.8rem;color:#8396b3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:860px){.fc{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fc{grid-template-columns:1fr}}
+/* lightbox + reveal */
+#lb{position:fixed;inset:0;background:rgba(5,10,20,.92);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out;padding:20px}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:10px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body id="top">
-<header class="hero">
-  <div class="wrap">
-    <img class="herologo" src="logo-banner.jpg" alt="Barkha's Vinus Realty Growth AI - Real Estate Marketing Intelligence">
-    <span class="tag">Assessment Project &middot; Vinus Consulting</span>
-    <h1>Vinus Realty Growth AI</h1>
-    <p>AI-powered real estate marketing and lead generation for Delhi NCR: strategy decks, research workflows, role-based AI experts and Perplexity research in one place.</p>
-    <a class="btn" href="#decks">View the decks</a>
-    <a class="btn ghost" href="#creatives">Creatives</a>
-    <a class="btn ghost" href="#video">Video</a>
-    <a class="btn ghost" href="#perplexity">Perplexity project</a>
-  </div>
-</header>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="#top"><img src="logo.svg" alt="Vinus logo"><span>VINUS<small>REALTY GROWTH AI</small></span></a>
+  <nav class="links"><a href="#how">Screenshots</a><a href="#decks">Decks</a><a href="#creatives">Creatives</a><a href="#video">Video</a><a href="#docs">Resources</a></nav>
+  <a class="dc" href="https://discord.gg/GdMe4u3SK" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3A19.7 19.7 0 0 0 3.7 4.4C.6 9 -.2 13.5.2 18a20 20 0 0 0 6 3l1-1.6c-.6-.2-1.100-.5-1.700-.8l.4-.3a14 14 0 0 0 12.200 0l.4.3c-.5.3-1.100.6-1.700.8l1 1.600a20 20 0 0 0 6-3c.5-5.200-.8-9.700-3.500-13.600zM8.500 15.300c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400zm7 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400z"/></svg>Join Discord</a>
+</div></header>
 
-<main class="wrap">
-  <section id="decks">
-    <h2>Presentation decks</h2>
-    <p class="sub">Download any deck as a PowerPoint file.</p>
-    <div class="grid">
-      <div class="card"><span class="n">01 &middot; STRATEGY</span><h3>2027 Growth Strategy</h3><p>Competitor analysis, social content, SEO blog plan, high-demand locations and revenue growth actions.</p><a href="Vinus_Consulting_2027_Growth_Strategy_Master_PPT.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">02 &middot; RESEARCH</span><h3>Competitor Research</h3><p>First-pass profiles of Investors Clinic, Anarock and Square Yards, with method and limits.</p><a href="Vinus_Competitor_Research__3_.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">03 &middot; SALES</span><h3>Sales Pipeline Analysis</h3><p>Funnel stages, lead sources and customer behaviour to find the highest-ROI segments.</p><a href="Vinus_Consulting_Sales_Pipeline_Analysis.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">04 &middot; MARKET</span><h3>High-Demand Locations</h3><p>Property price trends, investment drivers and an evaluation framework for key Indian markets.</p><a href="Vinus_High_Demand_Property_Locations_Investment_Opportunities.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">05 &middot; AI PROMPTS</span><h3>10 Prompt Examples</h3><p>What the assistant does and ten example prompts with their outcomes.</p><a href="Vinus_Realty_Growth_AI_10_Prompts_example.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">06 &middot; WORKFLOWS</span><h3>Research &amp; Summarization</h3><p>Competitor research, article summarization and market trend analysis workflows.</p><a href="Vinus_Realty_Growth_AI_Research_Workflows.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">07 &middot; AI EXPERTS</span><h3>Role-Based AI Experts</h3><p>Four specialised AI roles with responsibilities, outputs and practical examples.</p><a href="Vinus_Realty_Growth_AI_Role_Based_AI_Experts.pptx" download>Download PPTX</a></div>
-    </div>
-  </section>
+<section class="hero" style="padding-top:76px"><div class="orb o1"></div><div class="orb o2"></div>
+<div class="wrap hg">
+  <div><span class="tag">Portfolio project &middot; Vinus Consulting</span>
+  <h1>An AI assistant for <span>real estate marketing</span> and sales</h1>
+  <p>Plan campaigns, create ads and content, generate leads and analyse performance, all from one assistant built for Delhi NCR property marketing.</p>
+  <a class="btn" href="#how">View sample screenshots</a><a class="btn g" href="https://discord.gg/GdMe4u3SK" target="_blank" rel="noopener">Join the community</a></div>
+  <img class="banner" src="logo-banner.jpg" alt="Barkha's Vinus Realty Growth AI - Real Estate Marketing Intelligence">
+</div></section>
 
-  <section id="perplexity">
-    <h2>Perplexity project</h2>
-    <p class="sub">Scan with your phone or click the button to open the research session.</p>
-    <div class="grid">
-      <div class="card qr">
-        <img src="qr-perplexity-research.png" alt="QR code for the Perplexity competitor research session">
-        <h3>Competitor research session</h3>
-        <p>Source for the Competitor Research deck.</p>
-        <a href="https://www.perplexity.ai/session/dd439661-059d-48df-b40f-f1393a51f221" target="_blank" rel="noopener">Open in Perplexity</a>
-      </div>
-      <div class="card qr">
-        <img src="qr-perplexity-prompts.png" alt="QR code for the Perplexity prompts session">
-        <h3>Prompts session</h3>
-        <p>Linked from the 10 Prompt Examples deck.</p>
-        <a href="https://www.perplexity.ai/session/82a7ca91-ef9c-4a17-b54a-81fcebf8a919" target="_blank" rel="noopener">Open in Perplexity</a>
-      </div>
-    </div>
-  </section>
+<main>
+<section id="how"><div class="wrap">
+  <span class="eyebrow rv">Sample screenshots</span><h2 class="rv">AI Assistant Sample Screenshots</h2>
+  <p class="sub rv">Sample screenshots of the tasks performed with the AI assistant through Perplexity. Click any screenshot to enlarge it.</p>
+  <div class="step rv"><div class="st"><span class="num">1</span><h3>Set up the project workspace</h3><p>Add the assistant's instructions and your source files, such as brochures, creatives and reports, to one project. Every session then starts from the same brief.</p></div>
+    <div class="shots"><img src="shot-1.jpg" alt="Perplexity project workspace with instructions, sources and sessions"></div></div>
+  <div class="step rv"><div class="st"><span class="num">2</span><h3>Analyse campaign performance</h3><p>Share your Meta Ads data and get a clean table of leads, spend, cost per lead and CTR, followed by what is working, what is not and what to do next.</p></div>
+    <div class="shots"><img src="shot-2.jpg" alt="Lead campaign performance table"><img src="shot-3.jpg" alt="What is working and what is not analysis"></div></div>
+  <div class="step rv"><div class="st"><span class="num">3</span><h3>Research the market</h3><p>Ask for industry trends and opportunities. The assistant summarises the market with sources and keeps facts separate from predictions.</p></div>
+    <div class="shots"><img src="shot-4.jpg" alt="Market summary and key findings with sources"></div></div>
+  <div class="step rv"><div class="st"><span class="num">4</span><h3>Generate structured reports</h3><p>Use a prompt template to get a full performance report: campaign overview, performance summary, KPI formulas and analysis.</p></div>
+    <div class="shots"><img src="shot-5.jpg" alt="Digital marketing data analysis report overview"><img src="shot-6.jpg" alt="Performance summary and KPI formulas"><img src="shot-7.jpg" alt="Calculated metrics and performance analysis"></div></div>
+</div></section>
 
-  <section id="creatives">
-    <h2>Campaign creatives</h2>
-    <p class="sub">Sample Godrej GBC ad creatives for Meta. Click any image to view it full size.</p>
-    <div class="gal">
-      <a href="gbc-global-business-city.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-global-business-city.jpg" alt="Godrej GBC Global Business City ad, 1:1"></a>
-      <a href="gbc-golf-course-living-portrait.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-golf-course-living-portrait.jpg" alt="Golf-course living at Global Business City ad, 2:3 portrait"></a>
-      <a href="gbc-golf-course-living-dark.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-golf-course-living-dark.jpg" alt="Golf-course living ad in dark gold style, 1:1"></a>
-      <a href="gbc-greener-living.jpg" target="_blank" rel="noopener"><img loading="lazy" src="gbc-greener-living.jpg" alt="A greener way to live at Godrej GBC ad, 1:1"></a>
-    </div>
-    <p class="sub" style="margin-top:1rem">Prices, availability and project details are subject to change. Please confirm with the authorized representative.</p>
-  </section>
+<section id="decks" class="alt"><div class="wrap">
+  <span class="eyebrow rv">Strategy</span><h2 class="rv">Presentation decks</h2><p class="sub rv">Download any deck as a PowerPoint file.</p>
+  <div class="grid" id="g-decks"></div></div></section>
 
-  <section id="video">
-    <h2>Video</h2>
-    <p class="sub">Watch the project video.</p>
-    <div class="card" style="max-width:420px">
-      <div class="vwrap" id="vwrap" role="button" tabindex="0" aria-label="Play project video">
-        <img src="gbc-video-poster.jpg" alt="Vinus Realty Growth AI Quick Brief - play video">
-      </div>
-      <a href="gbc-video.mp4" download>Download MP4</a>
-    </div>
-  </section>
+<section id="creatives"><div class="wrap">
+  <span class="eyebrow rv">Creative</span><h2 class="rv">Campaign creatives</h2><p class="sub rv">Sample Godrej GBC ad creatives for Meta. Click to view full size. Prices, availability and project details are subject to change. Please confirm with the authorized representative.</p>
+  <div class="gal rv" id="g-cre"></div></div></section>
 
-  <section id="docs">
-    <h2>Documents &amp; audio</h2>
-    <p class="sub">Project documentation, output templates, the assistant skill file and campaign analysis.</p>
-    <div class="grid">
-      <div class="card"><span class="n">DOCUMENT</span><h3>Project Documentation</h3><p>Overview, purpose and target users of the Vinus Realty Growth AI assistant.</p><a href="Project_Documentation_Assistant.docx" download>Download DOCX</a></div>
-      <div class="card"><span class="n">DOCUMENT</span><h3>Output Templates</h3><p>Prompt and output templates, including a sample marketing strategy.</p><a href="Output_Templates.docx" download>Download DOCX</a></div>
-      <div class="card"><span class="n">SKILL FILE</span><h3>Assistant Skill (Markdown)</h3><p>The full instructions that define how Vinus Realty Growth AI works.</p><a href="Vinus_Realty_Growth_AI_SKILL.md" download>Download MD</a></div>
-      <div class="card"><span class="n">ANALYSIS</span><h3>Meta Ads Campaign Analysis</h3><p>Lead campaign results for Sep to Dec 2026: what worked, what didn't and next steps.</p><a href="Meta_Ads_Campaign_Analysis.pptx" download>Download PPTX</a></div>
-      <div class="card"><span class="n">AUDIO</span><h3>Audio recording</h3><p>Godrej golf-course homes audio file.</p><audio controls preload="none" src="godrej-gbc-audio.m4a"></audio><a href="godrej-gbc-audio.m4a" download>Download M4A</a></div>
-    </div>
-  </section>
+<section id="video" class="alt"><div class="wrap">
+  <span class="eyebrow rv">Watch</span><h2 class="rv">Project video</h2><p class="sub rv">A quick brief on the project.</p>
+  <div class="vwrap rv" id="vwrap" role="button" tabindex="0" aria-label="Play project video"><img src="gbc-video-poster.jpg" alt="Vinus Realty Growth AI Quick Brief - play video"></div></div></section>
 
-  <section id="plugin">
-    <h2>AI plugins &amp; skills</h2>
-    <p class="sub">The Vinus digital marketing skill for Claude, and the skill shared on Gemini.</p>
-    <div class="grid">
-      <div class="card"><span class="n">CLAUDE PLUGIN</span><h3>Digital Marketing &amp; Generative AI</h3><p>SEO, social media, Google Ads, content marketing and automation workflows.</p><a href="vinus-global-media-digital-marketing-generative-ai.zip" download>Download ZIP</a></div>
-<div class="card"><span class="n">GEMINI</span><h3>Gemini Skill</h3><p>The Vinus skill shared on Google Gemini. Opens in a new tab.</p><a href="https://gemini.google.com/customize/skills/d/1UD2cgvTlxx80nofROUo6v9q-aDA-Yys2?usp=sharing" target="_blank" rel="noopener">Open in Gemini</a></div>
-    </div>
-  </section>
+<section id="docs"><div class="wrap">
+  <span class="eyebrow rv">Resources</span><h2 class="rv">Documents, audio and plugins</h2><p class="sub rv">Project documentation, templates, skill files and the Perplexity project.</p>
+  <div class="grid" id="g-docs"></div>
+  <div class="grid" id="g-qr" style="margin-top:18px"></div></div></section>
+
+<section class="alt"><div class="wrap"><div class="cta rv">
+  <div><h2>Join the conversation on Discord</h2><p>Ask questions, share feedback and follow new updates to this project.</p></div>
+  <a class="dc" href="https://discord.gg/GdMe4u3SK" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3A19.7 19.7 0 0 0 3.7 4.4C.6 9 -.2 13.5.2 18a20 20 0 0 0 6 3l1-1.6c-.6-.2-1.100-.5-1.700-.8l.4-.3a14 14 0 0 0 12.200 0l.4.3c-.5.3-1.100.6-1.700.8l1 1.600a20 20 0 0 0 6-3c.5-5.200-.8-9.700-3.500-13.600zM8.500 15.300c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400zm7 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400z"/></svg>Join Discord</a>
+</div></div></section>
 </main>
 
-<footer class="site">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <img class="flogo" src="logo-banner.jpg" alt="Barkha's Vinus Realty Growth AI">
-        <p>AI-powered real estate marketing, lead generation and growth strategy for Vinus Consulting, Delhi NCR.</p>
-        <p>Built by Barkha Sharma, Digital Marketing Specialist.</p>
-      </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="#decks">Presentation decks</a></li>
-          <li><a href="#creatives">Campaign creatives</a></li>
-          <li><a href="#video">Video</a></li>
-          <li><a href="#docs">Documents</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Connect</h4>
-        <ul>
-          <li><a href="https://vinusconsulting.com/" target="_blank" rel="noopener">vinusconsulting.com</a></li>
-          <li><a href="#perplexity">Perplexity project</a></li>
-          <li><a href="#plugin">AI plugins &amp; skills</a></li>
-          <li><a href="#top">Back to top</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="bar">
-      <span>&copy; 2026 Vinus Realty Growth AI. All rights reserved.</span>
-      <span>Prices, availability and project details are subject to change. Please confirm with the authorized representative.</span>
-    </div>
+<footer class="site"><div class="wrap">
+  <div class="fc">
+    <div><a class="logo" href="#top"><img src="logo.svg" alt="Vinus logo"><span>VINUS<small>REALTY GROWTH AI</small></span></a>
+      <p>AI-powered real estate marketing, lead generation and growth strategy for Vinus Consulting, Delhi NCR.</p>
+      <a class="dc" href="https://discord.gg/GdMe4u3SK" target="_blank" rel="noopener">Join Discord</a></div>
+    <div><h4>Explore</h4><ul><li><a href="#how">Sample screenshots</a></li><li><a href="#decks">Decks</a></li><li><a href="#creatives">Creatives</a></li><li><a href="#video">Video</a></li></ul></div>
+    <div><h4>Resources</h4><ul><li><a href="#docs">Documents</a></li><li><a href="#docs">Perplexity project</a></li><li><a href="#docs">AI plugins</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="https://discord.gg/GdMe4u3SK" target="_blank" rel="noopener">Discord</a></li><li><a href="https://vinusconsulting.com/" target="_blank" rel="noopener">vinusconsulting.com</a></li><li><a href="#top">Back to top</a></li></ul></div>
   </div>
-</footer>
+  <div class="bar"><span>&copy; 2026 Vinus Realty Growth AI &middot; Built by Barkha Sharma</span><span>Prices, availability and project details are subject to change. Please confirm with the authorized representative.</span></div>
+</div></footer>
+
+<div id="lb"><img alt=""></div>
 <script>
-(function(){var w=document.getElementById('vwrap');if(!w)return;
-function play(){var v=document.createElement('video');v.controls=true;v.autoplay=true;v.playsInline=true;v.src='gbc-video.mp4';v.style.width='100%';w.innerHTML='';w.appendChild(v);w.style.cursor='default';w.onclick=null;}
-w.addEventListener('click',play);w.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play();}});})();
+var D=[["01 · STRATEGY","2027 Growth Strategy","Competitor analysis, social content, SEO blog plan, high-demand locations and growth actions.","Vinus_Consulting_2027_Growth_Strategy_Master_PPT.pptx"],
+["02 · RESEARCH","Competitor Research","First-pass profiles of Investors Clinic, Anarock and Square Yards, with method and limits.","Vinus_Competitor_Research__3_.pptx"],
+["03 · SALES","Sales Pipeline Analysis","Funnel stages, lead sources and customer behaviour to find the highest-ROI segments.","Vinus_Consulting_Sales_Pipeline_Analysis.pptx"],
+["04 · MARKET","High-Demand Locations","Price trends, investment drivers and an evaluation framework for key Indian markets.","Vinus_High_Demand_Property_Locations_Investment_Opportunities.pptx"],
+["05 · AI PROMPTS","10 Prompt Examples","What the assistant does, with ten example prompts and their outcomes.","Vinus_Realty_Growth_AI_10_Prompts_example.pptx"],
+["06 · WORKFLOWS","Research & Summarization","Competitor research, article summarization and market trend workflows.","Vinus_Realty_Growth_AI_Research_Workflows.pptx"],
+["07 · AI EXPERTS","Role-Based AI Experts","Four specialised AI roles with responsibilities, outputs and examples.","Vinus_Realty_Growth_AI_Role_Based_AI_Experts.pptx"]];
+var C=[["gbc-global-business-city.jpg","Godrej GBC Global Business City ad"],["gbc-golf-course-living-portrait.jpg","Golf-course living ad, portrait"],["gbc-golf-course-living-dark.jpg","Golf-course living ad, dark gold"],["gbc-greener-living.jpg","A greener way to live ad"]];
+var R=[["DOCUMENT","Project Documentation","Overview, purpose and target users of the assistant.","Project_Documentation_Assistant.docx","Download DOCX",1],
+["DOCUMENT","Output Templates","Prompt and output templates, including a sample marketing strategy.","Output_Templates.docx","Download DOCX",1],
+["SKILL FILE","Assistant Skill (Markdown)","The full instructions that define how Vinus Realty Growth AI works.","Vinus_Realty_Growth_AI_SKILL.md","Download MD",1],
+["ANALYSIS","Meta Ads Campaign Analysis","Lead campaign results: what worked, what didn't and next steps.","Meta_Ads_Campaign_Analysis.pptx","Download PPTX",1],
+["AUDIO","Audio recording","Godrej golf-course homes audio file.","godrej-gbc-audio.m4a","Download M4A",1,1],
+["CLAUDE PLUGIN","Digital Marketing & Generative AI","SEO, social media, Google Ads, content marketing and automation workflows.","vinus-global-media-digital-marketing-generative-ai.zip","Download ZIP",1],
+["GEMINI","Gemini Skill","The Vinus skill shared on Google Gemini. Opens in a new tab.","https://gemini.google.com/customize/skills/d/1UD2cgvTlxx80nofROUo6v9q-aDA-Yys2?usp=sharing","Open in Gemini",0]];
+var Q=[["","qr-perplexity-research.png","Competitor research session","https://www.perplexity.ai/session/dd439661-059d-48df-b40f-f1393a51f221"],["","qr-perplexity-prompts.png","Prompts session","https://www.perplexity.ai/session/82a7ca91-ef9c-4a17-b54a-81fcebf8a919"]];
+function $(i){return document.getElementById(i)}
+$("g-decks").innerHTML=D.map(function(d){return '<div class="card rv"><span class="n">'+d[0]+'</span><h3>'+d[1]+'</h3><p>'+d[2]+'</p><a class="l" href="'+d[3]+'" download>Download PPTX</a></div>'}).join("");
+$("g-cre").innerHTML=C.map(function(c){return '<a href="'+c[0]+'" target="_blank" rel="noopener"><img loading="lazy" src="'+c[0]+'" alt="'+c[1]+'"></a>'}).join("");
+$("g-docs").innerHTML=R.map(function(r){return '<div class="card rv"><span class="n">'+r[0]+'</span><h3>'+r[1]+'</h3><p>'+r[2]+'</p>'+(r[6]?'<audio controls preload="none" src="'+r[3]+'"></audio>':'')+'<a class="l" href="'+r[3]+'"'+(r[5]?' download':' target="_blank" rel="noopener"')+'>'+r[4]+'</a></div>'}).join("");
+$("g-qr").innerHTML=Q.map(function(q){return '<div class="card qr rv"><img src="'+q[1]+'" alt="QR code for '+q[2]+'"><h3>'+q[2]+'</h3><a class="l" href="'+q[3]+'" target="_blank" rel="noopener">Open in Perplexity</a></div>'}).join("");
+var lb=$("lb"),li=lb.querySelector("img");
+document.addEventListener("click",function(e){var t=e.target;if(t.closest&&t.closest(".shots")&&t.tagName=="IMG"){li.src=t.src;li.alt=t.alt;lb.classList.add("on")}else if(lb.contains(t)){lb.classList.remove("on")}});
+document.addEventListener("keydown",function(e){if(e.key=="Escape")lb.classList.remove("on")});
+var w=$("vwrap");function play(){var v=document.createElement("video");v.controls=true;v.autoplay=true;v.playsInline=true;v.src="gbc-video.mp4";w.innerHTML="";w.appendChild(v);w.style.cursor="default"}
+w.addEventListener("click",function(){if(!w.querySelector("video"))play()});w.addEventListener("keydown",function(e){if(e.key=="Enter"||e.key==" "){e.preventDefault();if(!w.querySelector("video"))play()}});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
 </script>
 </body>
 </html>
